@@ -1,4 +1,13 @@
-"""The Sunday Dispatch poster for Sunday 29 November 2026."""
+"""The Sunday Dispatch poster for Sunday 29 November 2026.
+
+Spain votes as far right eyes government;
+KMT holds Taipei as Taiwan votes;
+Netanyahu offers Eisenkot PM chair first;
+Houthis claim Riyadh strikes;
+two Italians killed in Kuwait drone attack;
+5.0 quake rattles Los Angeles;
+Alcaraz sends Spain into Davis Cup final.
+"""
 
 import os
 from pathlib import Path
